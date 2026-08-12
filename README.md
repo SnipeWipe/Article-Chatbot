@@ -8,7 +8,7 @@ The application extracts text from news URLs, generates semantic embeddings, sto
 
 # 🚀 Live Demo
 
-🔗 **Application:** https://article-chatbot-f5sszw23cfzxtru5xgk7yz.streamlit.app
+🔗 **Application:** https://article-chatbot-ybzy47rjylkrreb3gxbywg.streamlit.app
 
 Try the application live to:
 - 🌐 Process news article URLs
